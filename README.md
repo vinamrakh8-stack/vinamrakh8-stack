@@ -76,26 +76,91 @@
 
 ---
 
-## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| **FreeTwin** | Agentic AI coding assistant with multi-provider AI integration. |
-| **Kelvi AI** | Adaptive offline-first AI with intelligent resource management. |
-| **S-Nagrik** | Award-winning civic engagement and issue-reporting platform. |
-| **Sahaay Clinic** | AI-powered offline-first healthcare solution. |
-| **Dhatu Drishti** | Intelligent mining and environmental analytics platform. |
-| **Bee Voice+** | AI-powered voice assistant concept. |
+## 🚀 Featured GitHub Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [BeeBot — Bee Voice+](https://github.com/vinamrakh8-stack/BeeBot)
+
+AI-powered voice assistant featuring personal memory, intelligent tasks, meeting summaries, knowledge graphs and a mobile companion.
+
+**Tech:** Python · Flask · React · TypeScript · AI
+
+[![Repository](https://img.shields.io/badge/View_Repository-0D9488?style=flat-square&logo=github)](https://github.com/vinamrakh8-stack/BeeBot)
+
+</td>
+<td width="50%" valign="top">
+
+### ⛏️ [Dhatu Drishti](https://github.com/vinamrakh8-stack/Dhatu-Drishti)
+
+Intelligent mining operations dashboard featuring equipment monitoring, AI-powered risk analysis, environmental data and report generation.
+
+**Tech:** Python · Flask · Gemini AI · SQLAlchemy
+
+[![Repository](https://img.shields.io/badge/View_Repository-0D9488?style=flat-square&logo=github)](https://github.com/vinamrakh8-stack/Dhatu-Drishti)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 [Campus Vault](https://github.com/vinamrakh8-stack/CAMPUS_VAULT)
+
+Smart campus lost-and-found frontend prototype with simulated AI matching, ownership verification, QR claims and reward management.
+
+**Tech:** HTML · CSS · JavaScript
+
+[![Repository](https://img.shields.io/badge/View_Repository-0D9488?style=flat-square&logo=github)](https://github.com/vinamrakh8-stack/CAMPUS_VAULT)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔍 [Circle to Search](https://github.com/vinamrakh8-stack/circle-to-search)
+
+Desktop application designed for quick screenshot selection and automated image-based searching.
+
+**Tech:** Python · PyQt5 · OpenCV · PyAutoGUI
+
+[![Repository](https://img.shields.io/badge/View_Repository-0D9488?style=flat-square&logo=github)](https://github.com/vinamrakh8-stack/circle-to-search)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ [Automation Project](https://github.com/vinamrakh8-stack/Automation-project)
+
+System-level hardware detection and automation project built using C++.
+
+**Tech:** C++ · CMake
+
+[![Repository](https://img.shields.io/badge/View_Repository-0D9488?style=flat-square&logo=github)](https://github.com/vinamrakh8-stack/Automation-project)
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 More Projects
+
+- FreeTwin — Agentic AI Coding Assistant
+- Kelvi — Adaptive Offline AI
+- S-Nagrik — Civic Engagement Platform
+- Sahaay Clinic — AI Healthcare Solution
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<a href="https://github.com/vinamrakh8-stack?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-0D9488?style=for-the-badge&logo=github"/>
-</a>
+[![Explore All Repositories](https://img.shields.io/badge/Explore_All_Repositories-0D9488?style=for-the-badge&logo=github)](https://github.com/vinamrakh8-stack?tab=repositories)
 
 </div>
 
 ---
+
 
 ## 📊 GitHub Statistics
 
